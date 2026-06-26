@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Unblocked Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>🎮 Unblocked Games</header>
+  <main class="game-list">
+    <div class="game-card">
+      <h2>Subway Surfers</h2>
+      <a href="https://poki.com/br/g/subway-surfers" target="_blank">Jogar</a>
+    </div>
+    <div class="game-card">
+      <h2>Papa's Burgeria</h2>
+      <a href="https://www.crazygames.com/game/papas-burgeria" target="_blank">Jogar</a>
+    </div>
+    <div class="game-card">
+      <h2>Mais Jogos</h2>
+      <a href="https://poki.com/br" target="_blank">Explorar</a>
+    </div>
+  </main>
+</body>
+</html>
